@@ -1,0 +1,20 @@
+文件绝对路径：/home/hsy/npu_workspace/p4c/testdata
+相对路径：
+./p4_14_samples_outputs/switch_20160512/switch-midend.p4     49        
+./p4_14_samples_outputs/switch_20160512/switch-frontend.p4   49        
+./p4_14_samples_outputs/parser_dc_full-first.p4              39        
+./p4_14_samples_outputs/parser_dc_full.p4                    39        
+./p4_14_samples_outputs/port_vlan_mapping.p4                 38        
+./p4_14_samples_outputs/port_vlan_mapping-first.p4           38        
+./p4_14_samples_outputs/parser_dc_full-frontend.p4           37        
+./p4_14_samples_outputs/parser_dc_full-midend.p4             37        
+./p4_14_samples_outputs/port_vlan_mapping-frontend.p4        36        
+./p4_14_samples_outputs/port_vlan_mapping-midend.p4          36        
+./p4_16_samples_outputs/issue1897-bmv2-midend.p4             20        
+./p4_16_samples_outputs/parser-unroll-test9-midend.p4        16        
+./p4_16_samples_outputs/pins/pins_fabric-midend.p4           16        
+./p4_16_samples_outputs/pins/pins_middleblock-midend.p4      16        
+./p4_16_samples_outputs/pins/pins_fabric-frontend.p4         15        
+./p4_16_samples_outputs/pins/pins_middleblock-first.p4       15        
+./p4_16_samples_outputs/pins/pins_fabric-first.p4            15        
+./p4_16_samples_outputs/pins/pins_middleblock-frontend.p4    15  

@@ -1,0 +1,22 @@
+# Build directory
+build/
+
+# Object files (should not be in src directory, but just in case)
+*.o
+*.a
+*.so
+
+# Executables
+parser_example
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+

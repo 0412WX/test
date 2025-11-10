@@ -1,0 +1,5 @@
+{
+  "never_called": [
+    "extract_VL", "advance", "shift", "stack_ops", "lookahead", "checksum", "parser_op_method_call"
+  ]
+}

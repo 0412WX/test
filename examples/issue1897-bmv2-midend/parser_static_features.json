@@ -1,0 +1,9 @@
+{
+  "always_called": [
+    "extract",
+    "set"
+  ],
+  "never_called": [
+    "extract_VL", "advance", "shift", "stack_ops", "lookahead", "checksum"
+  ]
+}

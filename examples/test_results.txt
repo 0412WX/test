@@ -1,0 +1,103 @@
+# test_parser batch run results
+# time: 2025-10-30T13:53:13+08:00
+
+[RUN] issue1897-bmv2-midend
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/issue1897-bmv2-midend/issue1897-bmv2-midend.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/issue1897-bmv2-midend/PCAP/issue1897-bmv2-midend.parser_only_100k.pcap
+Packet #99996 verification failed: ethernet not valid
+Packet #99997 verification failed: ethernet not valid
+Packet #99998 verification failed: ethernet not valid
+Packet #99999 verification failed: ethernet not valid
+Summary: OK=0, FAIL=100000, TOTAL=100000
+exit_code=1
+
+[RUN] parser-unroll-test9-midend
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/parser-unroll-test9-midend/parser-unroll-test9-midend.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/parser-unroll-test9-midend/PCAP/parser-unroll-test9-midend.parser_only_100k.pcap
+Packet #99996 verification failed: ethernet not valid
+Packet #99997 verification failed: ethernet not valid
+Packet #99998 verification failed: ethernet not valid
+Packet #99999 verification failed: ethernet not valid
+Summary: OK=0, FAIL=100000, TOTAL=100000
+exit_code=1
+
+[RUN] pins_fabric-first
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_fabric-first/pins_fabric-first.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_fabric-first/PCAP/pins_fabric-first.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #9 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #9
+[DEBUG] PHV::push_back_header: Header object created successfully for 'arp'
+[DEBUG] PHVFactory::create: Successfully added header 'arp'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] pins_fabric-frontend
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_fabric-frontend/pins_fabric-frontend.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_fabric-frontend/PCAP/pins_fabric-frontend.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #9 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #9
+[DEBUG] PHV::push_back_header: Header object created successfully for 'arp'
+[DEBUG] PHVFactory::create: Successfully added header 'arp'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] pins_fabric-midend
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_fabric-midend/pins_fabric-midend.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_fabric-midend/PCAP/pins_fabric-midend.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #9 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #9
+[DEBUG] PHV::push_back_header: Header object created successfully for 'arp'
+[DEBUG] PHVFactory::create: Successfully added header 'arp'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] pins_middleblock-first
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_middleblock-first/pins_middleblock-first.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_middleblock-first/PCAP/pins_middleblock-first.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #9 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #9
+[DEBUG] PHV::push_back_header: Header object created successfully for 'arp'
+[DEBUG] PHVFactory::create: Successfully added header 'arp'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] pins_middleblock-frontend
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_middleblock-frontend/pins_middleblock-frontend.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_middleblock-frontend/PCAP/pins_middleblock-frontend.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #9 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #9
+[DEBUG] PHV::push_back_header: Header object created successfully for 'arp'
+[DEBUG] PHVFactory::create: Successfully added header 'arp'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] pins_middleblock-midend
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_middleblock-midend/pins_middleblock-midend.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/pins_middleblock-midend/PCAP/pins_middleblock-midend.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #9 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #9
+[DEBUG] PHV::push_back_header: Header object created successfully for 'arp'
+[DEBUG] PHVFactory::create: Successfully added header 'arp'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] switch
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/switch/switch.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/switch/PCAP/switch.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #4 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #4
+[DEBUG] PHV::push_back_header: Header object created successfully for 'vlan_tag_[1]'
+[DEBUG] PHVFactory::create: Successfully added header 'vlan_tag_[1]'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+
+[RUN] switch-first
+JSON: /home/hsy/npu_workspace/BMV2/Parser/examples/switch-first/switch-first.parser_only.json
+PCAP: /home/hsy/npu_workspace/BMV2/Parser/examples/switch-first/PCAP/switch-first.parser_only_100k.pcap
+[DEBUG] Header::Header: About to create Field #4 with bitwidth=1, nbytes=1
+[DEBUG] Header::Header: Successfully created Field #4
+[DEBUG] PHV::push_back_header: Header object created successfully for 'vlan_tag_[1]'
+[DEBUG] PHVFactory::create: Successfully added header 'vlan_tag_[1]'
+Summary: OK=100000, FAIL=0, TOTAL=100000
+exit_code=0
+

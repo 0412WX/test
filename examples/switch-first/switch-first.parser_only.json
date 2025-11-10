@@ -1,0 +1,6923 @@
+{
+  "calculations": [
+    {
+      "algo": "crc16",
+      "id": 0,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_1"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_2"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_3"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_4"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_5"
+          ]
+        }
+      ],
+      "name": "calc"
+    },
+    {
+      "algo": "crc16",
+      "id": 1,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_6"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_7"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_8"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_9"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_10"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_11"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_12"
+          ]
+        }
+      ],
+      "name": "calc_0"
+    },
+    {
+      "algo": "crc16",
+      "id": 2,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_13"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_14"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_15"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_16"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_17"
+          ]
+        }
+      ],
+      "name": "calc_1"
+    },
+    {
+      "algo": "crc16",
+      "id": 3,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_18"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_19"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_20"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_21"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_22"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_23"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_24"
+          ]
+        }
+      ],
+      "name": "calc_2"
+    },
+    {
+      "algo": "crc16",
+      "id": 4,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_25"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_26"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_27"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "scalars",
+            "tmp_28"
+          ]
+        }
+      ],
+      "name": "calc_3"
+    },
+    {
+      "algo": "csum16",
+      "id": 5,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "version"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "ihl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "diffserv"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "totalLen"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "identification"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "flags"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "fragOffset"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "ttl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "protocol"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "srcAddr"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "dstAddr"
+          ]
+        }
+      ],
+      "name": "calc_4",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6109,
+        "source_fragment": "update_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.inner_ipv4.ihl == 4w5, { hdr.inner_ipv4.version, hdr.inner_ipv4.ihl, hdr.inner_ipv4.diffserv, hdr.inner_ipv4.totalLen, hdr.inner_ipv4.identification, hdr.inner_ipv4.flags, hdr.inner_ipv4.fragOffset, hdr.inner_ipv4.ttl, hdr.inner_ipv4.protocol, hdr.inner_ipv4.srcAddr, hdr.inner_ipv4.dstAddr }, hdr.inner_ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      }
+    },
+    {
+      "algo": "csum16",
+      "id": 6,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "version"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "ihl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "diffserv"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "totalLen"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "identification"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "flags"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "fragOffset"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "ttl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "protocol"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "srcAddr"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "dstAddr"
+          ]
+        }
+      ],
+      "name": "calc_5",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6110,
+        "source_fragment": "update_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.ipv4.ihl == 4w5, { hdr.ipv4.version, hdr.ipv4.ihl, hdr.ipv4.diffserv, hdr.ipv4.totalLen, hdr.ipv4.identification, hdr.ipv4.flags, hdr.ipv4.fragOffset, hdr.ipv4.ttl, hdr.ipv4.protocol, hdr.ipv4.srcAddr, hdr.ipv4.dstAddr }, hdr.ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      }
+    },
+    {
+      "algo": "csum16",
+      "id": 7,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "version"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "ihl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "diffserv"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "totalLen"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "identification"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "flags"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "fragOffset"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "ttl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "protocol"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "srcAddr"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "inner_ipv4",
+            "dstAddr"
+          ]
+        }
+      ],
+      "name": "calc_6",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6102,
+        "source_fragment": "verify_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.inner_ipv4.ihl == 4w5, { hdr.inner_ipv4.version, hdr.inner_ipv4.ihl, hdr.inner_ipv4.diffserv, hdr.inner_ipv4.totalLen, hdr.inner_ipv4.identification, hdr.inner_ipv4.flags, hdr.inner_ipv4.fragOffset, hdr.inner_ipv4.ttl, hdr.inner_ipv4.protocol, hdr.inner_ipv4.srcAddr, hdr.inner_ipv4.dstAddr }, hdr.inner_ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      }
+    },
+    {
+      "algo": "csum16",
+      "id": 8,
+      "input": [
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "version"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "ihl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "diffserv"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "totalLen"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "identification"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "flags"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "fragOffset"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "ttl"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "protocol"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "srcAddr"
+          ]
+        },
+        {
+          "type": "field",
+          "value": [
+            "ipv4",
+            "dstAddr"
+          ]
+        }
+      ],
+      "name": "calc_7",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6103,
+        "source_fragment": "verify_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.ipv4.ihl == 4w5, { hdr.ipv4.version, hdr.ipv4.ihl, hdr.ipv4.diffserv, hdr.ipv4.totalLen, hdr.ipv4.identification, hdr.ipv4.flags, hdr.ipv4.fragOffset, hdr.ipv4.ttl, hdr.ipv4.protocol, hdr.ipv4.srcAddr, hdr.ipv4.dstAddr }, hdr.ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      }
+    }
+  ],
+  "checksums": [
+    {
+      "calculation": "calc_4",
+      "id": 0,
+      "if_cond": {
+        "type": "expression",
+        "value": {
+          "left": {
+            "type": "field",
+            "value": [
+              "inner_ipv4",
+              "ihl"
+            ]
+          },
+          "op": "==",
+          "right": {
+            "type": "hexstr",
+            "value": "0x05"
+          }
+        }
+      },
+      "name": "cksum",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6109,
+        "source_fragment": "update_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.inner_ipv4.ihl == 4w5, { hdr.inner_ipv4.version, hdr.inner_ipv4.ihl, hdr.inner_ipv4.diffserv, hdr.inner_ipv4.totalLen, hdr.inner_ipv4.identification, hdr.inner_ipv4.flags, hdr.inner_ipv4.fragOffset, hdr.inner_ipv4.ttl, hdr.inner_ipv4.protocol, hdr.inner_ipv4.srcAddr, hdr.inner_ipv4.dstAddr }, hdr.inner_ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      },
+      "target": [
+        "inner_ipv4",
+        "hdrChecksum"
+      ],
+      "type": "generic",
+      "update": true,
+      "verify": false
+    },
+    {
+      "calculation": "calc_5",
+      "id": 1,
+      "if_cond": {
+        "type": "expression",
+        "value": {
+          "left": {
+            "type": "field",
+            "value": [
+              "ipv4",
+              "ihl"
+            ]
+          },
+          "op": "==",
+          "right": {
+            "type": "hexstr",
+            "value": "0x05"
+          }
+        }
+      },
+      "name": "cksum_0",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6110,
+        "source_fragment": "update_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.ipv4.ihl == 4w5, { hdr.ipv4.version, hdr.ipv4.ihl, hdr.ipv4.diffserv, hdr.ipv4.totalLen, hdr.ipv4.identification, hdr.ipv4.flags, hdr.ipv4.fragOffset, hdr.ipv4.ttl, hdr.ipv4.protocol, hdr.ipv4.srcAddr, hdr.ipv4.dstAddr }, hdr.ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      },
+      "target": [
+        "ipv4",
+        "hdrChecksum"
+      ],
+      "type": "generic",
+      "update": true,
+      "verify": false
+    },
+    {
+      "calculation": "calc_6",
+      "id": 2,
+      "if_cond": {
+        "type": "expression",
+        "value": {
+          "left": {
+            "type": "field",
+            "value": [
+              "inner_ipv4",
+              "ihl"
+            ]
+          },
+          "op": "==",
+          "right": {
+            "type": "hexstr",
+            "value": "0x05"
+          }
+        }
+      },
+      "name": "cksum_1",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6102,
+        "source_fragment": "verify_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.inner_ipv4.ihl == 4w5, { hdr.inner_ipv4.version, hdr.inner_ipv4.ihl, hdr.inner_ipv4.diffserv, hdr.inner_ipv4.totalLen, hdr.inner_ipv4.identification, hdr.inner_ipv4.flags, hdr.inner_ipv4.fragOffset, hdr.inner_ipv4.ttl, hdr.inner_ipv4.protocol, hdr.inner_ipv4.srcAddr, hdr.inner_ipv4.dstAddr }, hdr.inner_ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      },
+      "target": [
+        "inner_ipv4",
+        "hdrChecksum"
+      ],
+      "type": "generic",
+      "update": false,
+      "verify": true
+    },
+    {
+      "calculation": "calc_7",
+      "id": 3,
+      "if_cond": {
+        "type": "expression",
+        "value": {
+          "left": {
+            "type": "field",
+            "value": [
+              "ipv4",
+              "ihl"
+            ]
+          },
+          "op": "==",
+          "right": {
+            "type": "hexstr",
+            "value": "0x05"
+          }
+        }
+      },
+      "name": "cksum_2",
+      "source_info": {
+        "column": 8,
+        "filename": "switch-first.p4",
+        "line": 6103,
+        "source_fragment": "verify_checksum<tuple<bit<4>, bit<4>, bit<8>, bit<16>, bit<16>, bit<3>, bit<13>, bit<8>, bit<8>, bit<32>, bit<32>>, bit<16>>(hdr.ipv4.ihl == 4w5, { hdr.ipv4.version, hdr.ipv4.ihl, hdr.ipv4.diffserv, hdr.ipv4.totalLen, hdr.ipv4.identification, hdr.ipv4.flags, hdr.ipv4.fragOffset, hdr.ipv4.ttl, hdr.ipv4.protocol, hdr.ipv4.srcAddr, hdr.ipv4.dstAddr }, hdr.ipv4.hdrChecksum, HashAlgorithm.csum16)"
+      },
+      "target": [
+        "ipv4",
+        "hdrChecksum"
+      ],
+      "type": "generic",
+      "update": false,
+      "verify": true
+    }
+  ],
+  "field_aliases": [
+    [
+      "queueing_metadata.enq_timestamp",
+      [
+        "standard_metadata",
+        "enq_timestamp"
+      ]
+    ],
+    [
+      "queueing_metadata.enq_qdepth",
+      [
+        "standard_metadata",
+        "enq_qdepth"
+      ]
+    ],
+    [
+      "queueing_metadata.deq_timedelta",
+      [
+        "standard_metadata",
+        "deq_timedelta"
+      ]
+    ],
+    [
+      "queueing_metadata.deq_qdepth",
+      [
+        "standard_metadata",
+        "deq_qdepth"
+      ]
+    ],
+    [
+      "intrinsic_metadata.ingress_global_timestamp",
+      [
+        "standard_metadata",
+        "ingress_global_timestamp"
+      ]
+    ],
+    [
+      "intrinsic_metadata.egress_global_timestamp",
+      [
+        "standard_metadata",
+        "egress_global_timestamp"
+      ]
+    ],
+    [
+      "intrinsic_metadata.mcast_grp",
+      [
+        "standard_metadata",
+        "mcast_grp"
+      ]
+    ],
+    [
+      "intrinsic_metadata.egress_rid",
+      [
+        "standard_metadata",
+        "egress_rid"
+      ]
+    ],
+    [
+      "intrinsic_metadata.priority",
+      [
+        "standard_metadata",
+        "priority"
+      ]
+    ]
+  ],
+  "force_arith": [],
+  "header_types": [
+    {
+      "fields": [
+        [
+          "tmp_0",
+          4,
+          false
+        ],
+        [
+          "key_0",
+          4,
+          false
+        ],
+        [
+          "key_1",
+          8,
+          false
+        ],
+        [
+          "key_2",
+          4,
+          false
+        ],
+        [
+          "key_3",
+          8,
+          false
+        ],
+        [
+          "tmp",
+          10,
+          false
+        ],
+        [
+          "tmp_1",
+          32,
+          false
+        ],
+        [
+          "tmp_2",
+          32,
+          false
+        ],
+        [
+          "tmp_3",
+          8,
+          false
+        ],
+        [
+          "tmp_4",
+          16,
+          false
+        ],
+        [
+          "tmp_5",
+          16,
+          false
+        ],
+        [
+          "tmp_6",
+          48,
+          false
+        ],
+        [
+          "tmp_7",
+          48,
+          false
+        ],
+        [
+          "tmp_8",
+          32,
+          false
+        ],
+        [
+          "tmp_9",
+          32,
+          false
+        ],
+        [
+          "tmp_10",
+          8,
+          false
+        ],
+        [
+          "tmp_11",
+          16,
+          false
+        ],
+        [
+          "tmp_12",
+          16,
+          false
+        ],
+        [
+          "tmp_13",
+          128,
+          false
+        ],
+        [
+          "tmp_14",
+          128,
+          false
+        ],
+        [
+          "tmp_15",
+          8,
+          false
+        ],
+        [
+          "tmp_16",
+          16,
+          false
+        ],
+        [
+          "tmp_17",
+          16,
+          false
+        ],
+        [
+          "tmp_18",
+          48,
+          false
+        ],
+        [
+          "tmp_19",
+          48,
+          false
+        ],
+        [
+          "tmp_20",
+          128,
+          false
+        ],
+        [
+          "tmp_21",
+          128,
+          false
+        ],
+        [
+          "tmp_22",
+          8,
+          false
+        ],
+        [
+          "tmp_23",
+          16,
+          false
+        ],
+        [
+          "tmp_24",
+          16,
+          false
+        ],
+        [
+          "tmp_25",
+          16,
+          false
+        ],
+        [
+          "tmp_26",
+          48,
+          false
+        ],
+        [
+          "tmp_27",
+          48,
+          false
+        ],
+        [
+          "tmp_28",
+          16,
+          false
+        ],
+        [
+          "tmp_29",
+          10,
+          false
+        ],
+        [
+          "tmp_30",
+          10,
+          false
+        ],
+        [
+          "tmp_31",
+          16,
+          false
+        ],
+        [
+          "tmp_32",
+          48,
+          false
+        ],
+        [
+          "tmp_33",
+          16,
+          false
+        ],
+        [
+          "tmp_34",
+          10,
+          false
+        ],
+        [
+          "key_4",
+          8,
+          false
+        ],
+        [
+          "key_5",
+          16,
+          false
+        ],
+        [
+          "key_6",
+          20,
+          false
+        ],
+        [
+          "key_7",
+          1,
+          false
+        ],
+        [
+          "key_8",
+          20,
+          false
+        ],
+        [
+          "key_9",
+          1,
+          false
+        ],
+        [
+          "key_10",
+          20,
+          false
+        ],
+        [
+          "key_11",
+          1,
+          false
+        ],
+        [
+          "key_12",
+          12,
+          false
+        ],
+        [
+          "key_13",
+          12,
+          false
+        ],
+        [
+          "key_14",
+          1,
+          false
+        ],
+        [
+          "key_15",
+          8,
+          false
+        ],
+        [
+          "key_16",
+          16,
+          false
+        ],
+        [
+          "metadata._acl_metadata_acl_deny0",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_acl_copy1",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_racl_deny2",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_acl_nexthop3",
+          16,
+          false
+        ],
+        [
+          "metadata._acl_metadata_racl_nexthop4",
+          16,
+          false
+        ],
+        [
+          "metadata._acl_metadata_acl_nexthop_type5",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_racl_nexthop_type6",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_acl_redirect7",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_racl_redirect8",
+          1,
+          false
+        ],
+        [
+          "metadata._acl_metadata_if_label9",
+          16,
+          false
+        ],
+        [
+          "metadata._acl_metadata_bd_label10",
+          16,
+          false
+        ],
+        [
+          "metadata._acl_metadata_acl_stats_index11",
+          14,
+          false
+        ],
+        [
+          "metadata._egress_filter_metadata_ifindex_check12",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_filter_metadata_bd13",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_filter_metadata_inner_bd14",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_metadata_bypass15",
+          1,
+          false
+        ],
+        [
+          "metadata._egress_metadata_port_type16",
+          2,
+          false
+        ],
+        [
+          "metadata._egress_metadata_payload_length17",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_metadata_smac_idx18",
+          9,
+          false
+        ],
+        [
+          "metadata._egress_metadata_bd19",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_metadata_outer_bd20",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_metadata_mac_da21",
+          48,
+          false
+        ],
+        [
+          "metadata._egress_metadata_routed22",
+          1,
+          false
+        ],
+        [
+          "metadata._egress_metadata_same_bd_check23",
+          16,
+          false
+        ],
+        [
+          "metadata._egress_metadata_drop_reason24",
+          8,
+          false
+        ],
+        [
+          "metadata._egress_metadata_ifindex25",
+          16,
+          false
+        ],
+        [
+          "metadata._fabric_metadata_packetType26",
+          3,
+          false
+        ],
+        [
+          "metadata._fabric_metadata_fabric_header_present27",
+          1,
+          false
+        ],
+        [
+          "metadata._fabric_metadata_reason_code28",
+          16,
+          false
+        ],
+        [
+          "metadata._fabric_metadata_dst_device29",
+          8,
+          false
+        ],
+        [
+          "metadata._fabric_metadata_dst_port30",
+          16,
+          false
+        ],
+        [
+          "metadata._global_config_metadata_enable_dod31",
+          1,
+          false
+        ],
+        [
+          "metadata._hash_metadata_hash132",
+          16,
+          false
+        ],
+        [
+          "metadata._hash_metadata_hash233",
+          16,
+          false
+        ],
+        [
+          "metadata._hash_metadata_entropy_hash34",
+          16,
+          false
+        ],
+        [
+          "metadata._i2e_metadata_ingress_tstamp35",
+          32,
+          false
+        ],
+        [
+          "metadata._i2e_metadata_mirror_session_id36",
+          16,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_ingress_port37",
+          9,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_ifindex38",
+          16,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_egress_ifindex39",
+          16,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_port_type40",
+          2,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_outer_bd41",
+          16,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_bd42",
+          16,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_drop_flag43",
+          1,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_drop_reason44",
+          8,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_control_frame45",
+          1,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_bypass_lookups46",
+          16,
+          false
+        ],
+        [
+          "metadata._ingress_metadata_sflow_take_sample47",
+          32,
+          false
+        ],
+        [
+          "metadata._int_metadata_switch_id48",
+          32,
+          false
+        ],
+        [
+          "metadata._int_metadata_insert_cnt49",
+          8,
+          false
+        ],
+        [
+          "metadata._int_metadata_insert_byte_cnt50",
+          16,
+          false
+        ],
+        [
+          "metadata._int_metadata_gpe_int_hdr_len51",
+          16,
+          false
+        ],
+        [
+          "metadata._int_metadata_gpe_int_hdr_len852",
+          8,
+          false
+        ],
+        [
+          "metadata._int_metadata_instruction_cnt53",
+          16,
+          false
+        ],
+        [
+          "metadata._int_metadata_i2e_sink54",
+          1,
+          false
+        ],
+        [
+          "metadata._int_metadata_i2e_source55",
+          1,
+          false
+        ],
+        [
+          "metadata._ipv4_metadata_lkp_ipv4_sa56",
+          32,
+          false
+        ],
+        [
+          "metadata._ipv4_metadata_lkp_ipv4_da57",
+          32,
+          false
+        ],
+        [
+          "metadata._ipv4_metadata_ipv4_unicast_enabled58",
+          1,
+          false
+        ],
+        [
+          "metadata._ipv4_metadata_ipv4_urpf_mode59",
+          2,
+          false
+        ],
+        [
+          "metadata._ipv6_metadata_lkp_ipv6_sa60",
+          128,
+          false
+        ],
+        [
+          "metadata._ipv6_metadata_lkp_ipv6_da61",
+          128,
+          false
+        ],
+        [
+          "metadata._ipv6_metadata_ipv6_unicast_enabled62",
+          1,
+          false
+        ],
+        [
+          "metadata._ipv6_metadata_ipv6_src_is_link_local63",
+          1,
+          false
+        ],
+        [
+          "metadata._ipv6_metadata_ipv6_urpf_mode64",
+          2,
+          false
+        ],
+        [
+          "metadata._l2_metadata_lkp_mac_sa65",
+          48,
+          false
+        ],
+        [
+          "metadata._l2_metadata_lkp_mac_da66",
+          48,
+          false
+        ],
+        [
+          "metadata._l2_metadata_lkp_pkt_type67",
+          3,
+          false
+        ],
+        [
+          "metadata._l2_metadata_lkp_mac_type68",
+          16,
+          false
+        ],
+        [
+          "metadata._l2_metadata_l2_nexthop69",
+          16,
+          false
+        ],
+        [
+          "metadata._l2_metadata_l2_nexthop_type70",
+          1,
+          false
+        ],
+        [
+          "metadata._l2_metadata_l2_redirect71",
+          1,
+          false
+        ],
+        [
+          "metadata._l2_metadata_l2_src_miss72",
+          1,
+          false
+        ],
+        [
+          "metadata._l2_metadata_l2_src_move73",
+          16,
+          false
+        ],
+        [
+          "metadata._l2_metadata_stp_group74",
+          10,
+          false
+        ],
+        [
+          "metadata._l2_metadata_stp_state75",
+          3,
+          false
+        ],
+        [
+          "metadata._l2_metadata_bd_stats_idx76",
+          16,
+          false
+        ],
+        [
+          "metadata._l2_metadata_learning_enabled77",
+          1,
+          false
+        ],
+        [
+          "metadata._l2_metadata_port_vlan_mapping_miss78",
+          1,
+          false
+        ],
+        [
+          "metadata._l2_metadata_same_if_check79",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_ip_type80",
+          2,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_ip_version81",
+          4,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_ip_proto82",
+          8,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_ip_tc83",
+          8,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_ip_ttl84",
+          8,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_l4_sport85",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_l4_dport86",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_outer_l4_sport87",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_lkp_outer_l4_dport88",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_vrf89",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_rmac_group90",
+          10,
+          false
+        ],
+        [
+          "metadata._l3_metadata_rmac_hit91",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_urpf_mode92",
+          2,
+          false
+        ],
+        [
+          "metadata._l3_metadata_urpf_hit93",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_urpf_check_fail94",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_urpf_bd_group95",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_fib_hit96",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_fib_nexthop97",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_fib_nexthop_type98",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_same_bd_check99",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_nexthop_index100",
+          16,
+          false
+        ],
+        [
+          "metadata._l3_metadata_routed101",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_outer_routed102",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_mtu_index103",
+          8,
+          false
+        ],
+        [
+          "metadata._l3_metadata_l3_copy104",
+          1,
+          false
+        ],
+        [
+          "metadata._l3_metadata_l3_mtu_check105",
+          16,
+          false
+        ],
+        [
+          "metadata._meter_metadata_meter_color106",
+          2,
+          false
+        ],
+        [
+          "metadata._meter_metadata_meter_index107",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_ipv4_mcast_key_type108",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_ipv4_mcast_key109",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_ipv6_mcast_key_type110",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_ipv6_mcast_key111",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_outer_mcast_route_hit112",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_outer_mcast_mode113",
+          2,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_mcast_route_hit114",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_mcast_bridge_hit115",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_ipv4_multicast_enabled116",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_ipv6_multicast_enabled117",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_igmp_snooping_enabled118",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_mld_snooping_enabled119",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_bd_mrpf_group120",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_mcast_rpf_group121",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_mcast_mode122",
+          2,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_multicast_route_mc_index123",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_multicast_bridge_mc_index124",
+          16,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_inner_replica125",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_replica126",
+          1,
+          false
+        ],
+        [
+          "metadata._multicast_metadata_mcast_grp127",
+          16,
+          false
+        ],
+        [
+          "metadata._nexthop_metadata_nexthop_type128",
+          1,
+          false
+        ],
+        [
+          "metadata._qos_metadata_outer_dscp129",
+          8,
+          false
+        ],
+        [
+          "metadata._qos_metadata_marked_cos130",
+          3,
+          false
+        ],
+        [
+          "metadata._qos_metadata_marked_dscp131",
+          8,
+          false
+        ],
+        [
+          "metadata._qos_metadata_marked_exp132",
+          3,
+          false
+        ],
+        [
+          "metadata._security_metadata_storm_control_color133",
+          1,
+          false
+        ],
+        [
+          "metadata._security_metadata_ipsg_enabled134",
+          1,
+          false
+        ],
+        [
+          "metadata._security_metadata_ipsg_check_fail135",
+          1,
+          false
+        ],
+        [
+          "metadata._sflow_metadata_sflow_session_id136",
+          16,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_ingress_tunnel_type137",
+          5,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_vni138",
+          24,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_mpls_enabled139",
+          1,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_mpls_label140",
+          20,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_mpls_exp141",
+          3,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_mpls_ttl142",
+          8,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_egress_tunnel_type143",
+          5,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_index144",
+          14,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_src_index145",
+          9,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_smac_index146",
+          9,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_dst_index147",
+          14,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_dmac_index148",
+          14,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_vnid149",
+          24,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_terminate150",
+          1,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_tunnel_if_check151",
+          1,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_egress_header_count152",
+          4,
+          false
+        ],
+        [
+          "metadata._tunnel_metadata_inner_ip_proto153",
+          8,
+          false
+        ],
+        [
+          "_padding_0",
+          1,
+          false
+        ]
+      ],
+      "id": 0,
+      "name": "scalars_0"
+    },
+    {
+      "fields": [
+        [
+          "ingress_port",
+          9,
+          false
+        ],
+        [
+          "egress_spec",
+          9,
+          false
+        ],
+        [
+          "egress_port",
+          9,
+          false
+        ],
+        [
+          "instance_type",
+          32,
+          false
+        ],
+        [
+          "packet_length",
+          32,
+          false
+        ],
+        [
+          "enq_timestamp",
+          32,
+          false
+        ],
+        [
+          "enq_qdepth",
+          19,
+          false
+        ],
+        [
+          "deq_timedelta",
+          32,
+          false
+        ],
+        [
+          "deq_qdepth",
+          19,
+          false
+        ],
+        [
+          "ingress_global_timestamp",
+          48,
+          false
+        ],
+        [
+          "egress_global_timestamp",
+          48,
+          false
+        ],
+        [
+          "mcast_grp",
+          16,
+          false
+        ],
+        [
+          "egress_rid",
+          16,
+          false
+        ],
+        [
+          "checksum_error",
+          1,
+          false
+        ],
+        [
+          "parser_error",
+          32,
+          false
+        ],
+        [
+          "priority",
+          3,
+          false
+        ],
+        [
+          "_padding",
+          3,
+          false
+        ]
+      ],
+      "id": 1,
+      "name": "standard_metadata"
+    },
+    {
+      "fields": [
+        [
+          "hwType",
+          16,
+          false
+        ],
+        [
+          "protoType",
+          16,
+          false
+        ],
+        [
+          "hwAddrLen",
+          8,
+          false
+        ],
+        [
+          "protoAddrLen",
+          8,
+          false
+        ],
+        [
+          "opcode",
+          16,
+          false
+        ]
+      ],
+      "id": 2,
+      "name": "arp_rarp_t"
+    },
+    {
+      "fields": [
+        [
+          "srcHwAddr",
+          48,
+          false
+        ],
+        [
+          "srcProtoAddr",
+          32,
+          false
+        ],
+        [
+          "dstHwAddr",
+          48,
+          false
+        ],
+        [
+          "dstProtoAddr",
+          32,
+          false
+        ]
+      ],
+      "id": 3,
+      "name": "arp_rarp_ipv4_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          3,
+          false
+        ],
+        [
+          "diag",
+          5,
+          false
+        ],
+        [
+          "state",
+          2,
+          false
+        ],
+        [
+          "p",
+          1,
+          false
+        ],
+        [
+          "f",
+          1,
+          false
+        ],
+        [
+          "c",
+          1,
+          false
+        ],
+        [
+          "a",
+          1,
+          false
+        ],
+        [
+          "d",
+          1,
+          false
+        ],
+        [
+          "m",
+          1,
+          false
+        ],
+        [
+          "detectMult",
+          8,
+          false
+        ],
+        [
+          "len",
+          8,
+          false
+        ],
+        [
+          "myDiscriminator",
+          32,
+          false
+        ],
+        [
+          "yourDiscriminator",
+          32,
+          false
+        ],
+        [
+          "desiredMinTxInterval",
+          32,
+          false
+        ],
+        [
+          "requiredMinRxInterval",
+          32,
+          false
+        ],
+        [
+          "requiredMinEchoRxInterval",
+          32,
+          false
+        ]
+      ],
+      "id": 4,
+      "name": "bfd_t"
+    },
+    {
+      "fields": [
+        [
+          "zero",
+          4,
+          false
+        ],
+        [
+          "reserved",
+          12,
+          false
+        ],
+        [
+          "seqNo",
+          16,
+          false
+        ]
+      ],
+      "id": 5,
+      "name": "eompls_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          4,
+          false
+        ],
+        [
+          "vlan",
+          12,
+          false
+        ],
+        [
+          "priority",
+          6,
+          false
+        ],
+        [
+          "span_id",
+          10,
+          false
+        ],
+        [
+          "timestamp",
+          32,
+          false
+        ],
+        [
+          "sgt_other",
+          32,
+          false
+        ]
+      ],
+      "id": 6,
+      "name": "erspan_header_t3_t"
+    },
+    {
+      "fields": [
+        [
+          "dstAddr",
+          48,
+          false
+        ],
+        [
+          "srcAddr",
+          48,
+          false
+        ],
+        [
+          "etherType",
+          16,
+          false
+        ]
+      ],
+      "id": 7,
+      "name": "ethernet_t"
+    },
+    {
+      "fields": [
+        [
+          "packetType",
+          3,
+          false
+        ],
+        [
+          "headerVersion",
+          2,
+          false
+        ],
+        [
+          "packetVersion",
+          2,
+          false
+        ],
+        [
+          "pad1",
+          1,
+          false
+        ],
+        [
+          "fabricColor",
+          3,
+          false
+        ],
+        [
+          "fabricQos",
+          5,
+          false
+        ],
+        [
+          "dstDevice",
+          8,
+          false
+        ],
+        [
+          "dstPortOrGroup",
+          16,
+          false
+        ]
+      ],
+      "id": 8,
+      "name": "fabric_header_t"
+    },
+    {
+      "fields": [
+        [
+          "egressQueue",
+          5,
+          false
+        ],
+        [
+          "txBypass",
+          1,
+          false
+        ],
+        [
+          "reserved",
+          2,
+          false
+        ],
+        [
+          "ingressPort",
+          16,
+          false
+        ],
+        [
+          "ingressIfindex",
+          16,
+          false
+        ],
+        [
+          "ingressBd",
+          16,
+          false
+        ],
+        [
+          "reasonCode",
+          16,
+          false
+        ]
+      ],
+      "id": 9,
+      "name": "fabric_header_cpu_t"
+    },
+    {
+      "fields": [
+        [
+          "rewriteIndex",
+          16,
+          false
+        ],
+        [
+          "egressPort",
+          10,
+          false
+        ],
+        [
+          "egressQueue",
+          5,
+          false
+        ],
+        [
+          "pad",
+          1,
+          false
+        ]
+      ],
+      "id": 10,
+      "name": "fabric_header_mirror_t"
+    },
+    {
+      "fields": [
+        [
+          "routed",
+          1,
+          false
+        ],
+        [
+          "outerRouted",
+          1,
+          false
+        ],
+        [
+          "tunnelTerminate",
+          1,
+          false
+        ],
+        [
+          "ingressTunnelType",
+          5,
+          false
+        ],
+        [
+          "ingressIfindex",
+          16,
+          false
+        ],
+        [
+          "ingressBd",
+          16,
+          false
+        ],
+        [
+          "mcastGrp",
+          16,
+          false
+        ]
+      ],
+      "id": 11,
+      "name": "fabric_header_multicast_t"
+    },
+    {
+      "fields": [
+        [
+          "sflow_session_id",
+          16,
+          false
+        ]
+      ],
+      "id": 12,
+      "name": "fabric_header_sflow_t"
+    },
+    {
+      "fields": [
+        [
+          "routed",
+          1,
+          false
+        ],
+        [
+          "outerRouted",
+          1,
+          false
+        ],
+        [
+          "tunnelTerminate",
+          1,
+          false
+        ],
+        [
+          "ingressTunnelType",
+          5,
+          false
+        ],
+        [
+          "nexthopIndex",
+          16,
+          false
+        ]
+      ],
+      "id": 13,
+      "name": "fabric_header_unicast_t"
+    },
+    {
+      "fields": [
+        [
+          "etherType",
+          16,
+          false
+        ]
+      ],
+      "id": 14,
+      "name": "fabric_payload_header_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          4,
+          false
+        ],
+        [
+          "type_",
+          4,
+          false
+        ],
+        [
+          "sof",
+          8,
+          false
+        ],
+        [
+          "rsvd1",
+          32,
+          false
+        ],
+        [
+          "ts_upper",
+          32,
+          false
+        ],
+        [
+          "ts_lower",
+          32,
+          false
+        ],
+        [
+          "size_",
+          32,
+          false
+        ],
+        [
+          "eof",
+          8,
+          false
+        ],
+        [
+          "rsvd2",
+          24,
+          false
+        ]
+      ],
+      "id": 15,
+      "name": "fcoe_header_t"
+    },
+    {
+      "fields": [
+        [
+          "ver",
+          2,
+          false
+        ],
+        [
+          "optLen",
+          6,
+          false
+        ],
+        [
+          "oam",
+          1,
+          false
+        ],
+        [
+          "critical",
+          1,
+          false
+        ],
+        [
+          "reserved",
+          6,
+          false
+        ],
+        [
+          "protoType",
+          16,
+          false
+        ],
+        [
+          "vni",
+          24,
+          false
+        ],
+        [
+          "reserved2",
+          8,
+          false
+        ]
+      ],
+      "id": 16,
+      "name": "genv_t"
+    },
+    {
+      "fields": [
+        [
+          "C",
+          1,
+          false
+        ],
+        [
+          "R",
+          1,
+          false
+        ],
+        [
+          "K",
+          1,
+          false
+        ],
+        [
+          "S",
+          1,
+          false
+        ],
+        [
+          "s",
+          1,
+          false
+        ],
+        [
+          "recurse",
+          3,
+          false
+        ],
+        [
+          "flags",
+          5,
+          false
+        ],
+        [
+          "ver",
+          3,
+          false
+        ],
+        [
+          "proto",
+          16,
+          false
+        ]
+      ],
+      "id": 17,
+      "name": "gre_t"
+    },
+    {
+      "fields": [
+        [
+          "typeCode",
+          16,
+          false
+        ],
+        [
+          "hdrChecksum",
+          16,
+          false
+        ]
+      ],
+      "id": 18,
+      "name": "icmp_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          4,
+          false
+        ],
+        [
+          "ihl",
+          4,
+          false
+        ],
+        [
+          "diffserv",
+          8,
+          false
+        ],
+        [
+          "totalLen",
+          16,
+          false
+        ],
+        [
+          "identification",
+          16,
+          false
+        ],
+        [
+          "flags",
+          3,
+          false
+        ],
+        [
+          "fragOffset",
+          13,
+          false
+        ],
+        [
+          "ttl",
+          8,
+          false
+        ],
+        [
+          "protocol",
+          8,
+          false
+        ],
+        [
+          "hdrChecksum",
+          16,
+          false
+        ],
+        [
+          "srcAddr",
+          32,
+          false
+        ],
+        [
+          "dstAddr",
+          32,
+          false
+        ]
+      ],
+      "id": 19,
+      "name": "ipv4_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          4,
+          false
+        ],
+        [
+          "trafficClass",
+          8,
+          false
+        ],
+        [
+          "flowLabel",
+          20,
+          false
+        ],
+        [
+          "payloadLen",
+          16,
+          false
+        ],
+        [
+          "nextHdr",
+          8,
+          false
+        ],
+        [
+          "hopLimit",
+          8,
+          false
+        ],
+        [
+          "srcAddr",
+          128,
+          false
+        ],
+        [
+          "dstAddr",
+          128,
+          false
+        ]
+      ],
+      "id": 20,
+      "name": "ipv6_t"
+    },
+    {
+      "fields": [
+        [
+          "srcPort",
+          16,
+          false
+        ],
+        [
+          "dstPort",
+          16,
+          false
+        ],
+        [
+          "verifTag",
+          32,
+          false
+        ],
+        [
+          "checksum",
+          32,
+          false
+        ]
+      ],
+      "id": 21,
+      "name": "sctp_t"
+    },
+    {
+      "fields": [
+        [
+          "srcPort",
+          16,
+          false
+        ],
+        [
+          "dstPort",
+          16,
+          false
+        ],
+        [
+          "seqNo",
+          32,
+          false
+        ],
+        [
+          "ackNo",
+          32,
+          false
+        ],
+        [
+          "dataOffset",
+          4,
+          false
+        ],
+        [
+          "res",
+          4,
+          false
+        ],
+        [
+          "flags",
+          8,
+          false
+        ],
+        [
+          "window",
+          16,
+          false
+        ],
+        [
+          "checksum",
+          16,
+          false
+        ],
+        [
+          "urgentPtr",
+          16,
+          false
+        ]
+      ],
+      "id": 22,
+      "name": "tcp_t"
+    },
+    {
+      "fields": [
+        [
+          "srcPort",
+          16,
+          false
+        ],
+        [
+          "dstPort",
+          16,
+          false
+        ],
+        [
+          "length_",
+          16,
+          false
+        ],
+        [
+          "checksum",
+          16,
+          false
+        ]
+      ],
+      "id": 23,
+      "name": "udp_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "egress_port_id",
+          31,
+          false
+        ]
+      ],
+      "id": 24,
+      "name": "int_egress_port_id_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "egress_port_tx_utilization",
+          31,
+          false
+        ]
+      ],
+      "id": 25,
+      "name": "int_egress_port_tx_utilization_header_t"
+    },
+    {
+      "fields": [
+        [
+          "ver",
+          2,
+          false
+        ],
+        [
+          "rep",
+          2,
+          false
+        ],
+        [
+          "c",
+          1,
+          false
+        ],
+        [
+          "e",
+          1,
+          false
+        ],
+        [
+          "rsvd1",
+          5,
+          false
+        ],
+        [
+          "ins_cnt",
+          5,
+          false
+        ],
+        [
+          "max_hop_cnt",
+          8,
+          false
+        ],
+        [
+          "total_hop_cnt",
+          8,
+          false
+        ],
+        [
+          "instruction_mask_0003",
+          4,
+          false
+        ],
+        [
+          "instruction_mask_0407",
+          4,
+          false
+        ],
+        [
+          "instruction_mask_0811",
+          4,
+          false
+        ],
+        [
+          "instruction_mask_1215",
+          4,
+          false
+        ],
+        [
+          "rsvd2",
+          16,
+          false
+        ]
+      ],
+      "id": 26,
+      "name": "int_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "hop_latency",
+          31,
+          false
+        ]
+      ],
+      "id": 27,
+      "name": "int_hop_latency_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "ingress_port_id_1",
+          15,
+          false
+        ],
+        [
+          "ingress_port_id_0",
+          16,
+          false
+        ]
+      ],
+      "id": 28,
+      "name": "int_ingress_port_id_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "ingress_tstamp",
+          31,
+          false
+        ]
+      ],
+      "id": 29,
+      "name": "int_ingress_tstamp_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "q_congestion",
+          31,
+          false
+        ]
+      ],
+      "id": 30,
+      "name": "int_q_congestion_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "q_occupancy1",
+          7,
+          false
+        ],
+        [
+          "q_occupancy0",
+          24,
+          false
+        ]
+      ],
+      "id": 31,
+      "name": "int_q_occupancy_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "switch_id",
+          31,
+          false
+        ]
+      ],
+      "id": 32,
+      "name": "int_switch_id_header_t"
+    },
+    {
+      "fields": [
+        [
+          "flags",
+          8,
+          false
+        ],
+        [
+          "nonce",
+          24,
+          false
+        ],
+        [
+          "lsbsInstanceId",
+          32,
+          false
+        ]
+      ],
+      "id": 33,
+      "name": "lisp_t"
+    },
+    {
+      "fields": [
+        [
+          "dsap",
+          8,
+          false
+        ],
+        [
+          "ssap",
+          8,
+          false
+        ],
+        [
+          "control_",
+          8,
+          false
+        ]
+      ],
+      "id": 34,
+      "name": "llc_header_t"
+    },
+    {
+      "fields": [
+        [
+          "oam",
+          1,
+          false
+        ],
+        [
+          "context",
+          1,
+          false
+        ],
+        [
+          "flags",
+          6,
+          false
+        ],
+        [
+          "reserved",
+          8,
+          false
+        ],
+        [
+          "protoType",
+          16,
+          false
+        ],
+        [
+          "spath",
+          24,
+          false
+        ],
+        [
+          "sindex",
+          8,
+          false
+        ]
+      ],
+      "id": 35,
+      "name": "nsh_t"
+    },
+    {
+      "fields": [
+        [
+          "network_platform",
+          32,
+          false
+        ],
+        [
+          "network_shared",
+          32,
+          false
+        ],
+        [
+          "service_platform",
+          32,
+          false
+        ],
+        [
+          "service_shared",
+          32,
+          false
+        ]
+      ],
+      "id": 36,
+      "name": "nsh_context_t"
+    },
+    {
+      "fields": [
+        [
+          "tni",
+          24,
+          false
+        ],
+        [
+          "flow_id",
+          8,
+          false
+        ]
+      ],
+      "id": 37,
+      "name": "nvgre_t"
+    },
+    {
+      "fields": [
+        [
+          "ib_grh",
+          320,
+          false
+        ],
+        [
+          "ib_bth",
+          96,
+          false
+        ]
+      ],
+      "id": 38,
+      "name": "roce_header_t"
+    },
+    {
+      "fields": [
+        [
+          "ib_bth",
+          96,
+          false
+        ]
+      ],
+      "id": 39,
+      "name": "roce_v2_header_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          32,
+          false
+        ],
+        [
+          "addrType",
+          32,
+          false
+        ],
+        [
+          "ipAddress",
+          32,
+          false
+        ],
+        [
+          "subAgentId",
+          32,
+          false
+        ],
+        [
+          "seqNumber",
+          32,
+          false
+        ],
+        [
+          "uptime",
+          32,
+          false
+        ],
+        [
+          "numSamples",
+          32,
+          false
+        ]
+      ],
+      "id": 40,
+      "name": "sflow_hdr_t"
+    },
+    {
+      "fields": [
+        [
+          "enterprise",
+          20,
+          false
+        ],
+        [
+          "format",
+          12,
+          false
+        ],
+        [
+          "flowDataLength",
+          32,
+          false
+        ],
+        [
+          "headerProtocol",
+          32,
+          false
+        ],
+        [
+          "frameLength",
+          32,
+          false
+        ],
+        [
+          "bytesRemoved",
+          32,
+          false
+        ],
+        [
+          "headerSize",
+          32,
+          false
+        ]
+      ],
+      "id": 41,
+      "name": "sflow_raw_hdr_record_t"
+    },
+    {
+      "fields": [
+        [
+          "enterprise",
+          20,
+          false
+        ],
+        [
+          "format",
+          12,
+          false
+        ],
+        [
+          "sampleLength",
+          32,
+          false
+        ],
+        [
+          "seqNumer",
+          32,
+          false
+        ],
+        [
+          "srcIdType",
+          8,
+          false
+        ],
+        [
+          "srcIdIndex",
+          24,
+          false
+        ],
+        [
+          "samplingRate",
+          32,
+          false
+        ],
+        [
+          "samplePool",
+          32,
+          false
+        ],
+        [
+          "numDrops",
+          32,
+          false
+        ],
+        [
+          "inputIfindex",
+          32,
+          false
+        ],
+        [
+          "outputIfindex",
+          32,
+          false
+        ],
+        [
+          "numFlowRecords",
+          32,
+          false
+        ]
+      ],
+      "id": 42,
+      "name": "sflow_sample_t"
+    },
+    {
+      "fields": [
+        [
+          "oui",
+          24,
+          false
+        ],
+        [
+          "type_",
+          16,
+          false
+        ]
+      ],
+      "id": 43,
+      "name": "snap_header_t"
+    },
+    {
+      "fields": [
+        [
+          "version",
+          2,
+          false
+        ],
+        [
+          "reserved",
+          2,
+          false
+        ],
+        [
+          "multiDestination",
+          1,
+          false
+        ],
+        [
+          "optLength",
+          5,
+          false
+        ],
+        [
+          "hopCount",
+          6,
+          false
+        ],
+        [
+          "egressRbridge",
+          16,
+          false
+        ],
+        [
+          "ingressRbridge",
+          16,
+          false
+        ]
+      ],
+      "id": 44,
+      "name": "trill_t"
+    },
+    {
+      "fields": [
+        [
+          "direction",
+          1,
+          false
+        ],
+        [
+          "pointer",
+          1,
+          false
+        ],
+        [
+          "destVif",
+          14,
+          false
+        ],
+        [
+          "looped",
+          1,
+          false
+        ],
+        [
+          "reserved",
+          1,
+          false
+        ],
+        [
+          "version",
+          2,
+          false
+        ],
+        [
+          "srcVif",
+          12,
+          false
+        ]
+      ],
+      "id": 45,
+      "name": "vntag_t"
+    },
+    {
+      "fields": [
+        [
+          "flags",
+          8,
+          false
+        ],
+        [
+          "reserved",
+          24,
+          false
+        ],
+        [
+          "vni",
+          24,
+          false
+        ],
+        [
+          "reserved2",
+          8,
+          false
+        ]
+      ],
+      "id": 46,
+      "name": "vxlan_t"
+    },
+    {
+      "fields": [
+        [
+          "flags",
+          8,
+          false
+        ],
+        [
+          "reserved",
+          16,
+          false
+        ],
+        [
+          "next_proto",
+          8,
+          false
+        ],
+        [
+          "vni",
+          24,
+          false
+        ],
+        [
+          "reserved2",
+          8,
+          false
+        ]
+      ],
+      "id": 47,
+      "name": "vxlan_gpe_t"
+    },
+    {
+      "fields": [
+        [
+          "int_type",
+          8,
+          false
+        ],
+        [
+          "rsvd",
+          8,
+          false
+        ],
+        [
+          "len",
+          8,
+          false
+        ],
+        [
+          "next_proto",
+          8,
+          false
+        ]
+      ],
+      "id": 48,
+      "name": "vxlan_gpe_int_header_t"
+    },
+    {
+      "fields": [
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "val",
+          31,
+          false
+        ]
+      ],
+      "id": 49,
+      "name": "int_value_t"
+    },
+    {
+      "fields": [
+        [
+          "label",
+          20,
+          false
+        ],
+        [
+          "exp",
+          3,
+          false
+        ],
+        [
+          "bos",
+          1,
+          false
+        ],
+        [
+          "ttl",
+          8,
+          false
+        ]
+      ],
+      "id": 50,
+      "name": "mpls_t"
+    },
+    {
+      "fields": [
+        [
+          "pcp",
+          3,
+          false
+        ],
+        [
+          "cfi",
+          1,
+          false
+        ],
+        [
+          "vid",
+          12,
+          false
+        ],
+        [
+          "etherType",
+          16,
+          false
+        ]
+      ],
+      "id": 51,
+      "name": "vlan_tag_t"
+    }
+  ],
+  "headers": [
+    {
+      "header_type": "scalars_0",
+      "id": 0,
+      "metadata": true,
+      "name": "scalars",
+      "pi_omit": true
+    },
+    {
+      "header_type": "standard_metadata",
+      "id": 1,
+      "metadata": true,
+      "name": "standard_metadata",
+      "pi_omit": true
+    },
+    {
+      "header_type": "arp_rarp_t",
+      "id": 2,
+      "metadata": false,
+      "name": "arp_rarp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "arp_rarp_ipv4_t",
+      "id": 3,
+      "metadata": false,
+      "name": "arp_rarp_ipv4",
+      "pi_omit": true
+    },
+    {
+      "header_type": "bfd_t",
+      "id": 4,
+      "metadata": false,
+      "name": "bfd",
+      "pi_omit": true
+    },
+    {
+      "header_type": "eompls_t",
+      "id": 5,
+      "metadata": false,
+      "name": "eompls",
+      "pi_omit": true
+    },
+    {
+      "header_type": "erspan_header_t3_t",
+      "id": 6,
+      "metadata": false,
+      "name": "erspan_t3_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "ethernet_t",
+      "id": 7,
+      "metadata": false,
+      "name": "ethernet",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_header_t",
+      "id": 8,
+      "metadata": false,
+      "name": "fabric_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_header_cpu_t",
+      "id": 9,
+      "metadata": false,
+      "name": "fabric_header_cpu",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_header_mirror_t",
+      "id": 10,
+      "metadata": false,
+      "name": "fabric_header_mirror",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_header_multicast_t",
+      "id": 11,
+      "metadata": false,
+      "name": "fabric_header_multicast",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_header_sflow_t",
+      "id": 12,
+      "metadata": false,
+      "name": "fabric_header_sflow",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_header_unicast_t",
+      "id": 13,
+      "metadata": false,
+      "name": "fabric_header_unicast",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fabric_payload_header_t",
+      "id": 14,
+      "metadata": false,
+      "name": "fabric_payload_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "fcoe_header_t",
+      "id": 15,
+      "metadata": false,
+      "name": "fcoe",
+      "pi_omit": true
+    },
+    {
+      "header_type": "genv_t",
+      "id": 16,
+      "metadata": false,
+      "name": "genv",
+      "pi_omit": true
+    },
+    {
+      "header_type": "gre_t",
+      "id": 17,
+      "metadata": false,
+      "name": "gre",
+      "pi_omit": true
+    },
+    {
+      "header_type": "icmp_t",
+      "id": 18,
+      "metadata": false,
+      "name": "icmp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "ethernet_t",
+      "id": 19,
+      "metadata": false,
+      "name": "inner_ethernet",
+      "pi_omit": true
+    },
+    {
+      "header_type": "icmp_t",
+      "id": 20,
+      "metadata": false,
+      "name": "inner_icmp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "ipv4_t",
+      "id": 21,
+      "metadata": false,
+      "name": "inner_ipv4",
+      "pi_omit": true
+    },
+    {
+      "header_type": "ipv6_t",
+      "id": 22,
+      "metadata": false,
+      "name": "inner_ipv6",
+      "pi_omit": true
+    },
+    {
+      "header_type": "sctp_t",
+      "id": 23,
+      "metadata": false,
+      "name": "inner_sctp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "tcp_t",
+      "id": 24,
+      "metadata": false,
+      "name": "inner_tcp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "udp_t",
+      "id": 25,
+      "metadata": false,
+      "name": "inner_udp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_egress_port_id_header_t",
+      "id": 26,
+      "metadata": false,
+      "name": "int_egress_port_id_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_egress_port_tx_utilization_header_t",
+      "id": 27,
+      "metadata": false,
+      "name": "int_egress_port_tx_utilization_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_header_t",
+      "id": 28,
+      "metadata": false,
+      "name": "int_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_hop_latency_header_t",
+      "id": 29,
+      "metadata": false,
+      "name": "int_hop_latency_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_ingress_port_id_header_t",
+      "id": 30,
+      "metadata": false,
+      "name": "int_ingress_port_id_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_ingress_tstamp_header_t",
+      "id": 31,
+      "metadata": false,
+      "name": "int_ingress_tstamp_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_q_congestion_header_t",
+      "id": 32,
+      "metadata": false,
+      "name": "int_q_congestion_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_q_occupancy_header_t",
+      "id": 33,
+      "metadata": false,
+      "name": "int_q_occupancy_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_switch_id_header_t",
+      "id": 34,
+      "metadata": false,
+      "name": "int_switch_id_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "ipv4_t",
+      "id": 35,
+      "metadata": false,
+      "name": "ipv4",
+      "pi_omit": true
+    },
+    {
+      "header_type": "ipv6_t",
+      "id": 36,
+      "metadata": false,
+      "name": "ipv6",
+      "pi_omit": true
+    },
+    {
+      "header_type": "lisp_t",
+      "id": 37,
+      "metadata": false,
+      "name": "lisp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "llc_header_t",
+      "id": 38,
+      "metadata": false,
+      "name": "llc_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "nsh_t",
+      "id": 39,
+      "metadata": false,
+      "name": "nsh",
+      "pi_omit": true
+    },
+    {
+      "header_type": "nsh_context_t",
+      "id": 40,
+      "metadata": false,
+      "name": "nsh_context",
+      "pi_omit": true
+    },
+    {
+      "header_type": "nvgre_t",
+      "id": 41,
+      "metadata": false,
+      "name": "nvgre",
+      "pi_omit": true
+    },
+    {
+      "header_type": "udp_t",
+      "id": 42,
+      "metadata": false,
+      "name": "outer_udp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "roce_header_t",
+      "id": 43,
+      "metadata": false,
+      "name": "roce",
+      "pi_omit": true
+    },
+    {
+      "header_type": "roce_v2_header_t",
+      "id": 44,
+      "metadata": false,
+      "name": "roce_v2",
+      "pi_omit": true
+    },
+    {
+      "header_type": "sctp_t",
+      "id": 45,
+      "metadata": false,
+      "name": "sctp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "sflow_hdr_t",
+      "id": 46,
+      "metadata": false,
+      "name": "sflow",
+      "pi_omit": true
+    },
+    {
+      "header_type": "sflow_raw_hdr_record_t",
+      "id": 47,
+      "metadata": false,
+      "name": "sflow_raw_hdr_record",
+      "pi_omit": true
+    },
+    {
+      "header_type": "sflow_sample_t",
+      "id": 48,
+      "metadata": false,
+      "name": "sflow_sample",
+      "pi_omit": true
+    },
+    {
+      "header_type": "snap_header_t",
+      "id": 49,
+      "metadata": false,
+      "name": "snap_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "tcp_t",
+      "id": 50,
+      "metadata": false,
+      "name": "tcp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "trill_t",
+      "id": 51,
+      "metadata": false,
+      "name": "trill",
+      "pi_omit": true
+    },
+    {
+      "header_type": "udp_t",
+      "id": 52,
+      "metadata": false,
+      "name": "udp",
+      "pi_omit": true
+    },
+    {
+      "header_type": "vntag_t",
+      "id": 53,
+      "metadata": false,
+      "name": "vntag",
+      "pi_omit": true
+    },
+    {
+      "header_type": "vxlan_t",
+      "id": 54,
+      "metadata": false,
+      "name": "vxlan",
+      "pi_omit": true
+    },
+    {
+      "header_type": "vxlan_gpe_t",
+      "id": 55,
+      "metadata": false,
+      "name": "vxlan_gpe",
+      "pi_omit": true
+    },
+    {
+      "header_type": "vxlan_gpe_int_header_t",
+      "id": 56,
+      "metadata": false,
+      "name": "vxlan_gpe_int_header",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 57,
+      "metadata": false,
+      "name": "int_val[0]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 58,
+      "metadata": false,
+      "name": "int_val[1]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 59,
+      "metadata": false,
+      "name": "int_val[2]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 60,
+      "metadata": false,
+      "name": "int_val[3]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 61,
+      "metadata": false,
+      "name": "int_val[4]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 62,
+      "metadata": false,
+      "name": "int_val[5]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 63,
+      "metadata": false,
+      "name": "int_val[6]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 64,
+      "metadata": false,
+      "name": "int_val[7]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 65,
+      "metadata": false,
+      "name": "int_val[8]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 66,
+      "metadata": false,
+      "name": "int_val[9]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 67,
+      "metadata": false,
+      "name": "int_val[10]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 68,
+      "metadata": false,
+      "name": "int_val[11]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 69,
+      "metadata": false,
+      "name": "int_val[12]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 70,
+      "metadata": false,
+      "name": "int_val[13]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 71,
+      "metadata": false,
+      "name": "int_val[14]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 72,
+      "metadata": false,
+      "name": "int_val[15]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 73,
+      "metadata": false,
+      "name": "int_val[16]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 74,
+      "metadata": false,
+      "name": "int_val[17]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 75,
+      "metadata": false,
+      "name": "int_val[18]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 76,
+      "metadata": false,
+      "name": "int_val[19]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 77,
+      "metadata": false,
+      "name": "int_val[20]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 78,
+      "metadata": false,
+      "name": "int_val[21]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 79,
+      "metadata": false,
+      "name": "int_val[22]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "int_value_t",
+      "id": 80,
+      "metadata": false,
+      "name": "int_val[23]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "mpls_t",
+      "id": 81,
+      "metadata": false,
+      "name": "mpls[0]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "mpls_t",
+      "id": 82,
+      "metadata": false,
+      "name": "mpls[1]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "mpls_t",
+      "id": 83,
+      "metadata": false,
+      "name": "mpls[2]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "vlan_tag_t",
+      "id": 84,
+      "metadata": false,
+      "name": "vlan_tag_[0]",
+      "pi_omit": true
+    },
+    {
+      "header_type": "vlan_tag_t",
+      "id": 85,
+      "metadata": false,
+      "name": "vlan_tag_[1]",
+      "pi_omit": true
+    }
+  ],
+  "parse_vsets": [],
+  "parsers": [
+    {
+      "id": 0,
+      "init_state": "start",
+      "name": "parser",
+      "parse_states": [
+        {
+          "id": 0,
+          "name": "parse_arp_rarp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "arp_rarp"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "arp_rarp",
+                "protoType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_arp_rarp_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "name": "parse_arp_rarp_ipv4",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "arp_rarp_ipv4"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "parse_eompls",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x06"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "parse_erspan_t3",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "erspan_t3_header"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "parse_ethernet",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "ethernet"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "ethernet",
+                "etherType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": "0xfe00",
+              "next_state": "parse_llc_header",
+              "type": "hexstr",
+              "value": "0x0000"
+            },
+            {
+              "mask": "0xfa00",
+              "next_state": "parse_llc_header",
+              "type": "hexstr",
+              "value": "0x0000"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_fabric_header",
+              "type": "hexstr",
+              "value": "0x9000"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_vlan",
+              "type": "hexstr",
+              "value": "0x8100"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_qinq",
+              "type": "hexstr",
+              "value": "0x9100"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_mpls",
+              "type": "hexstr",
+              "value": "0x8847"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6",
+              "type": "hexstr",
+              "value": "0x86dd"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_arp_rarp",
+              "type": "hexstr",
+              "value": "0x0806"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x88cc"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x8809"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "parse_fabric_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_header"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "fabric_header",
+                "packetType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_fabric_header_unicast",
+              "type": "hexstr",
+              "value": "0x01"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_fabric_header_multicast",
+              "type": "hexstr",
+              "value": "0x02"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_fabric_header_mirror",
+              "type": "hexstr",
+              "value": "0x03"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_fabric_header_cpu",
+              "type": "hexstr",
+              "value": "0x05"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "parse_fabric_header_cpu",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_header_cpu"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._ingress_metadata_bypass_lookups46"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "fabric_header_cpu",
+                    "reasonCode"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "fabric_header_cpu",
+                "reasonCode"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_fabric_sflow_header",
+              "type": "hexstr",
+              "value": "0x0004"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_fabric_payload_header",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "parse_fabric_header_mirror",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_header_mirror"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_fabric_payload_header",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "parse_fabric_header_multicast",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_header_multicast"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_fabric_payload_header",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "parse_fabric_header_unicast",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_header_unicast"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_fabric_payload_header",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "parse_fabric_payload_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_payload_header"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "fabric_payload_header",
+                "etherType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": "0xfe00",
+              "next_state": "parse_llc_header",
+              "type": "hexstr",
+              "value": "0x0000"
+            },
+            {
+              "mask": "0xfa00",
+              "next_state": "parse_llc_header",
+              "type": "hexstr",
+              "value": "0x0000"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_vlan",
+              "type": "hexstr",
+              "value": "0x8100"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_qinq",
+              "type": "hexstr",
+              "value": "0x9100"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_mpls",
+              "type": "hexstr",
+              "value": "0x8847"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6",
+              "type": "hexstr",
+              "value": "0x86dd"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_arp_rarp",
+              "type": "hexstr",
+              "value": "0x0806"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x88cc"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x8809"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "parse_fabric_sflow_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "fabric_header_sflow"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_fabric_payload_header",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "parse_geneve",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "genv"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_tunnel_vni138"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "genv",
+                    "vni"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x04"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "genv",
+                "ver"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "genv",
+                "optLen"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "genv",
+                "protoType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "hexstr",
+              "value": "0x00006558"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv4",
+              "type": "hexstr",
+              "value": "0x00000800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv6",
+              "type": "hexstr",
+              "value": "0x000086dd"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "parse_gpe_int_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "vxlan_gpe_int_header"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._int_metadata_gpe_int_hdr_len51"
+                  ]
+                },
+                {
+                  "type": "expression",
+                  "value": {
+                    "type": "expression",
+                    "value": {
+                      "left": {
+                        "type": "field",
+                        "value": [
+                          "vxlan_gpe_int_header",
+                          "len"
+                        ]
+                      },
+                      "op": "&",
+                      "right": {
+                        "type": "hexstr",
+                        "value": "0xffff"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_int_header",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "parse_gre",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "gre"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "C"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "R"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "K"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "S"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "s"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "recurse"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "flags"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "ver"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "gre",
+                "proto"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_nvgre",
+              "type": "hexstr",
+              "value": "0x00000100000000006558"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_gre_ipv4",
+              "type": "hexstr",
+              "value": "0x00000000000000000800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_gre_ipv6",
+              "type": "hexstr",
+              "value": "0x000000000000000086dd"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_erspan_t3",
+              "type": "hexstr",
+              "value": "0x000000000000000022eb"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "parse_gre_ipv4",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x02"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv4",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "parse_gre_ipv6",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x02"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv6",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "parse_icmp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "icmp"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_outer_l4_sport87"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "icmp",
+                    "typeCode"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "icmp",
+                "typeCode"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": "0xfe00",
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x8200"
+            },
+            {
+              "mask": "0xfc00",
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x8400"
+            },
+            {
+              "mask": "0xff00",
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x8800"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "parse_inner_ethernet",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "inner_ethernet"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l2_metadata_lkp_mac_sa65"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ethernet",
+                    "srcAddr"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l2_metadata_lkp_mac_da66"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ethernet",
+                    "dstAddr"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "inner_ethernet",
+                "etherType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv6",
+              "type": "hexstr",
+              "value": "0x86dd"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "name": "parse_inner_icmp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "inner_icmp"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_l4_sport85"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_icmp",
+                    "typeCode"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "name": "parse_inner_ipv4",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "inner_ipv4"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._ipv4_metadata_lkp_ipv4_sa56"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv4",
+                    "srcAddr"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._ipv4_metadata_lkp_ipv4_da57"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv4",
+                    "dstAddr"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_ip_proto82"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv4",
+                    "protocol"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_ip_ttl84"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv4",
+                    "ttl"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "inner_ipv4",
+                "fragOffset"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "inner_ipv4",
+                "ihl"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "inner_ipv4",
+                "protocol"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_icmp",
+              "type": "hexstr",
+              "value": "0x00000501"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_tcp",
+              "type": "hexstr",
+              "value": "0x00000506"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_udp",
+              "type": "hexstr",
+              "value": "0x00000511"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "name": "parse_inner_ipv6",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "inner_ipv6"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._ipv6_metadata_lkp_ipv6_sa60"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv6",
+                    "srcAddr"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._ipv6_metadata_lkp_ipv6_da61"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv6",
+                    "dstAddr"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_ip_proto82"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv6",
+                    "nextHdr"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_ip_ttl84"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_ipv6",
+                    "hopLimit"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "inner_ipv6",
+                "nextHdr"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_icmp",
+              "type": "hexstr",
+              "value": "0x3a"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_tcp",
+              "type": "hexstr",
+              "value": "0x06"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_udp",
+              "type": "hexstr",
+              "value": "0x11"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "name": "parse_inner_tcp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "inner_tcp"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_l4_sport85"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_tcp",
+                    "srcPort"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_l4_dport86"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_tcp",
+                    "dstPort"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "name": "parse_inner_udp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "inner_udp"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_l4_sport85"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_udp",
+                    "srcPort"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_l4_dport86"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "inner_udp",
+                    "dstPort"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "name": "parse_int_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "int_header"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._int_metadata_instruction_cnt53"
+                  ]
+                },
+                {
+                  "type": "expression",
+                  "value": {
+                    "type": "expression",
+                    "value": {
+                      "left": {
+                        "type": "field",
+                        "value": [
+                          "int_header",
+                          "ins_cnt"
+                        ]
+                      },
+                      "op": "&",
+                      "right": {
+                        "type": "hexstr",
+                        "value": "0xffff"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "int_header",
+                "rsvd1"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "int_header",
+                "total_hop_cnt"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "hexstr",
+              "value": "0x0000"
+            },
+            {
+              "mask": "0x0f00",
+              "next_state": "parse_int_val",
+              "type": "hexstr",
+              "value": "0x0000"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "name": "parse_int_val",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "stack",
+                  "value": "int_val"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "stack_field",
+              "value": [
+                "int_val",
+                "bos"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_int_val",
+              "type": "hexstr",
+              "value": "0x00"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "hexstr",
+              "value": "0x01"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "name": "parse_ipv4",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "ipv4"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "ipv4",
+                "fragOffset"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "ipv4",
+                "ihl"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "ipv4",
+                "protocol"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_icmp",
+              "type": "hexstr",
+              "value": "0x00000501"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_tcp",
+              "type": "hexstr",
+              "value": "0x00000506"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_udp",
+              "type": "hexstr",
+              "value": "0x00000511"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_gre",
+              "type": "hexstr",
+              "value": "0x0000052f"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4_in_ip",
+              "type": "hexstr",
+              "value": "0x00000504"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6_in_ip",
+              "type": "hexstr",
+              "value": "0x00000529"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x00000002"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x00000058"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x00000059"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x00000067"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x00000070"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "name": "parse_ipv4_in_ip",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x03"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv4",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "name": "parse_ipv6",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "ipv6"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "ipv6",
+                "nextHdr"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_icmp",
+              "type": "hexstr",
+              "value": "0x3a"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_tcp",
+              "type": "hexstr",
+              "value": "0x06"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4_in_ip",
+              "type": "hexstr",
+              "value": "0x04"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_udp",
+              "type": "hexstr",
+              "value": "0x11"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_gre",
+              "type": "hexstr",
+              "value": "0x2f"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6_in_ip",
+              "type": "hexstr",
+              "value": "0x29"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x58"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x59"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x67"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x70"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "name": "parse_ipv6_in_ip",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x03"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv6",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "name": "parse_llc_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "llc_header"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "llc_header",
+                "dsap"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "llc_header",
+                "ssap"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_snap_header",
+              "type": "hexstr",
+              "value": "0xaaaa"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0xfefe"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "name": "parse_mpls",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "stack",
+                  "value": "mpls"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "stack_field",
+              "value": [
+                "mpls",
+                "bos"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_mpls",
+              "type": "hexstr",
+              "value": "0x00"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_mpls_bos",
+              "type": "hexstr",
+              "value": "0x01"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "name": "parse_mpls_bos",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "tmp_0"
+                  ]
+                },
+                {
+                  "type": "lookahead",
+                  "value": [
+                    0,
+                    4
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "scalars",
+                "tmp_0"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_mpls_inner_ipv4",
+              "type": "hexstr",
+              "value": "0x04"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_mpls_inner_ipv6",
+              "type": "hexstr",
+              "value": "0x06"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_eompls",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "name": "parse_mpls_inner_ipv4",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x09"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv4",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "name": "parse_mpls_inner_ipv6",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x09"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ipv6",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "name": "parse_nvgre",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "nvgre"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x05"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_tunnel_vni138"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "nvgre",
+                    "tni"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "name": "parse_qinq",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "vlan_tag_[0]"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "vlan_tag_[0]",
+                "etherType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_qinq_vlan",
+              "type": "hexstr",
+              "value": "0x8100"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "parse_qinq_vlan",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "vlan_tag_[1]"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "vlan_tag_[1]",
+                "etherType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_mpls",
+              "type": "hexstr",
+              "value": "0x8847"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6",
+              "type": "hexstr",
+              "value": "0x86dd"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_arp_rarp",
+              "type": "hexstr",
+              "value": "0x0806"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x88cc"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x8809"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "name": "parse_set_prio_high",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "standard_metadata",
+                    "priority"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x05"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "name": "parse_set_prio_med",
+          "parser_ops": [
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "standard_metadata",
+                    "priority"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x03"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "name": "parse_sflow",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "sflow"
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "name": "parse_snap_header",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "snap_header"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "snap_header",
+                "type_"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_vlan",
+              "type": "hexstr",
+              "value": "0x8100"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_qinq",
+              "type": "hexstr",
+              "value": "0x9100"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_mpls",
+              "type": "hexstr",
+              "value": "0x8847"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6",
+              "type": "hexstr",
+              "value": "0x86dd"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_arp_rarp",
+              "type": "hexstr",
+              "value": "0x0806"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x88cc"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x8809"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "name": "parse_tcp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "tcp"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_outer_l4_sport87"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "tcp",
+                    "srcPort"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_outer_l4_dport88"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "tcp",
+                    "dstPort"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "tcp",
+                "dstPort"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x00b3"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x027f"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "name": "parse_udp",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "udp"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_outer_l4_sport87"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "udp",
+                    "srcPort"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._l3_metadata_lkp_outer_l4_dport88"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "udp",
+                    "dstPort"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "udp",
+                "dstPort"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_vxlan",
+              "type": "hexstr",
+              "value": "0x12b5"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_geneve",
+              "type": "hexstr",
+              "value": "0x17c1"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_vxlan_gpe",
+              "type": "hexstr",
+              "value": "0x12b6"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x0043"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x0044"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x0222"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x0223"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x0208"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x0209"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_med",
+              "type": "hexstr",
+              "value": "0x07c1"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_sflow",
+              "type": "hexstr",
+              "value": "0x18c7"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "name": "parse_vlan",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "vlan_tag_[0]"
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "vlan_tag_[0]",
+                "etherType"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_mpls",
+              "type": "hexstr",
+              "value": "0x8847"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv4",
+              "type": "hexstr",
+              "value": "0x0800"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_ipv6",
+              "type": "hexstr",
+              "value": "0x86dd"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_arp_rarp",
+              "type": "hexstr",
+              "value": "0x0806"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x88cc"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_set_prio_high",
+              "type": "hexstr",
+              "value": "0x8809"
+            },
+            {
+              "mask": null,
+              "next_state": null,
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "name": "parse_vxlan",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "vxlan"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x01"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_tunnel_vni138"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "vxlan",
+                    "vni"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "name": "parse_vxlan_gpe",
+          "parser_ops": [
+            {
+              "op": "extract",
+              "parameters": [
+                {
+                  "type": "regular",
+                  "value": "vxlan_gpe"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_ingress_tunnel_type137"
+                  ]
+                },
+                {
+                  "type": "hexstr",
+                  "value": "0x0c"
+                }
+              ]
+            },
+            {
+              "op": "set",
+              "parameters": [
+                {
+                  "type": "field",
+                  "value": [
+                    "scalars",
+                    "metadata._tunnel_metadata_tunnel_vni138"
+                  ]
+                },
+                {
+                  "type": "field",
+                  "value": [
+                    "vxlan_gpe",
+                    "vni"
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition_key": [
+            {
+              "type": "field",
+              "value": [
+                "vxlan_gpe",
+                "flags"
+              ]
+            },
+            {
+              "type": "field",
+              "value": [
+                "vxlan_gpe",
+                "next_proto"
+              ]
+            }
+          ],
+          "transitions": [
+            {
+              "mask": "0x08ff",
+              "next_state": "parse_gpe_int_header",
+              "type": "hexstr",
+              "value": "0x0805"
+            },
+            {
+              "mask": null,
+              "next_state": "parse_inner_ethernet",
+              "type": "default",
+              "value": null
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "name": "start",
+          "parser_ops": [],
+          "transition_key": [],
+          "transitions": [
+            {
+              "mask": null,
+              "next_state": "parse_ethernet",
+              "type": "default",
+              "value": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

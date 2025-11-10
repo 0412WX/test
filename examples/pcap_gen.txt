@@ -1,0 +1,86 @@
+PCAP 生成规则（基于 parser-only JSON）
+
+一、输入/输出
+- 输入 JSON：parser-only 格式（示例：switch-first.parser_only.json / switch.parser_only.json）
+  - 需包含：parsers.parse_states、init_state、每个 state 的 parser_ops、transition_key、transitions
+  - 可选：header_types/headers（用于名称一致性），非必须
+- 输出 PCAP：LinkType = Ethernet (DLT=1)，10K 报文目标集
+  - PCAP 全局头：magic=0xa1b2c3d4, v2.4, snaplen=65535, network=1
+
+二、解析图遍历（路径覆盖）
+- 为每个 parser 执行 DFS，从 init_state 出发覆盖所有可达路径
+- 累积：
+  1) headers：当前状态的 extract 操作中被提取的 header 名称顺序表
+  2) decisions：基于 transition_key 与 transitions 记录键值决策
+     - 支持类型：
+       - hexstr：记录 (key_fields_tuple, int(value,16))
+       - default：记录 (key_fields_tuple, 'default')
+     - 若 state 无 transition_key 或无 transitions，则将当前路径视为终止路径
+- key_fields_tuple 形如 ('ethernet','ethertype')、('ipv4','protocol') 等（按 JSON 提供顺序）
+
+三、按路径合成报文
+- 基础负载：payload = 16B 任意数据（b'\x00' * 16）
+- 决策解释：
+  - 以太类型 EtherType（优先级：决策→推断→默认）
+    - 若 decisions 中含 ('ethernet','ethertype') 且为整数，则 etype = value & 0xFFFF
+    - 若此键为 'default' 且未先前确定 etype，则设 etype = 0x88B5（实验性占位）
+  - IPv4 L4 协议号（优先级：决策→默认）
+    - 若 decisions 中含 ('ipv4','protocol') 且为整数，则 ip_proto = value & 0xFF
+    - 若此键为 'default'，则 ip_proto = 59（IPv6 No Next Header）
+- L4 构造（在 L3 之前）：
+  - 若 headers 含 udp 或 ip_proto==17：UDP(src=12345,dst=80)
+  - 否则若 headers 含 tcp 或 ip_proto==6：TCP(PSH+ACK 简化首部)
+  - 否则若 ip_proto==1：ICMP Echo
+  - 否则：保持 payload 不变
+- L3 构造：
+  - 若 headers 含 ipv4 或 (etype==0x0800 或 etype 未定)：IPv4（最小首部，proto=ip_proto）并将 etype 置为 0x0800（若之前未定）
+  - 否则若 headers 含 ipv6 或 etype==0x86DD：IPv6（next_header 根据是否含 udp/tcp 决定，否则 59），etype=0x86DD
+  - 否则：L3 = payload（无网络层）
+- VLAN/MPLS（L2 层内嵌）：
+  - 若 etype==0x8100 且 headers 中包含以 'vlan' 开头的条目：
+    - 支持 1~2 层 VLAN：VID=100 作为内层，若有第二层再叠 VID=200（外层 ethertype=0x8100）
+  - 若 etype==0x8847 且 headers 含 mpls：
+    - labels = 至少 1 个，至多 3 个（按 headers 中 mpls 出现次数上限 3）
+    - 内部 ethertype 固定 0x0800（与脚本一致），后接 L3 载荷
+- 以太网头：固定目的/源 MAC（001122334455 / 66778899aabb），类型字段使用 etype（若仍未定，默认 0x0800）
+
+四、默认与兜底策略
+- 当路径涉及 default 分支且无法解析具体值时：
+  - EtherType default → 0x88B5
+  - IPv4 protocol default → 59
+- 所有写入以太类型需掩码至 0xFFFF；IPv4 协议号需掩码至 0xFF
+- 未识别的 header 名不阻断路径，仅影响合成偏好（例如不触发对应 L3/L4 构造）
+
+五、路径覆盖到样本集扩展
+- 首先对每条解析路径合成 1 个报文
+- 若生成数 < 10,000，则对已有报文随机轻微扰动扩增：
+  - 在以太网头后（offset >=14）随机挑 2 个字节，异或 1~255 的随机值
+  - 直至达到目标数量或无法继续
+
+六、PCAP 写入格式
+- 全局头：<IHHIIII 小端编码
+  - 0xa1b2c3d4, 2, 4, 0, 0, 65535, 1
+- 每包记录头：<IIII 小端编码
+  - ts_sec=0, ts_usec=0, incl_len=len(pkt), orig_len=len(pkt)
+- 按顺序写入每个数据包
+
+七、支持的协议元素（当前脚本能力）
+- L2：Ethernet, VLAN(802.1Q), MPLS
+- L3：IPv4（无选项最小头）, IPv6（固定地址与 hop_limit）
+- L4：UDP, TCP(简化首部), ICMP Echo
+
+八、约束与注意事项
+- 解析图仅使用单键 transition（假设 transition_key 只有一个元素）
+- 不处理掩码匹配、vset、复合键等高级情况
+- 不计算真实校验和（UDP/TCP/ICMP/IPv4 均置 0），便于覆盖路径而非协议合规
+- VLAN 层数最多 2 层；MPLS labels 最多 3 个
+- IPv6 next_header 选择：优先根据 headers 中 L4 决定（UDP/TCP），否则 59
+- 若某路径无 L3 判定，直接用 L4 负载作为以太负载
+
+九、建议扩展（可选）
+- 支持 transition 的掩码与 vset
+- 根据 header_types 定义推导真实变长头部与字段值
+- 按 parse graph path 生成更贴合的字段（随机但满足条件）
+- 生成多样 MAC/IP/端口，增强覆盖的同时保留路径语义
+
+（以上规则与 examples/switch-first/make_pcap_from_parser_json.py、examples/switch/make_pcap_from_parser_json.py 的实现保持一致，仅做文字化归纳与边界说明。）
