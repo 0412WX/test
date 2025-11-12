@@ -32,6 +32,12 @@
 
 namespace bm {
 
+// Forward declaration for core primitives
+namespace core {
+struct assign_header_stack;
+struct assign_union_stack;
+}  // namespace core
+
 using header_stack_id_t = p4object_id_t;
 
 //! Interface to a P4 stack (of headers or header unions).
@@ -109,11 +115,9 @@ template <typename T, typename ShiftImpl>
 class Stack : public StackIface, public NamedP4Object {
  public:
   friend class PHV;
-  // Removed: friend declarations for core action primitives
-  // These were previously needed for core::assign_header_stack and
-  // core::assign_union_stack which are no longer used.
-  // friend struct core::assign_header_stack;
-  // friend struct core::assign_union_stack;
+  // Friend declarations for core action primitives
+  friend struct core::assign_header_stack;
+  friend struct core::assign_union_stack;
 
   Stack(const std::string &name, p4object_id_t id);
 
