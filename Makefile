@@ -7,7 +7,7 @@ CC = gcc
 JSONCPP_INC = -I../behavioral-model/third_party/jsoncpp/include
 # Check if jsoncpp library exists in system
 ifneq ($(wildcard /usr/lib/x86_64-linux-gnu/libjsoncpp.so*),)
-  JSONCPP_LIB = -ljsoncpp
+  JSONCPP_LIB = /usr/lib/x86_64-linux-gnu/libjsoncpp.so.1.7.4
 else ifneq ($(wildcard ../behavioral-model/third_party/jsoncpp/lib/libjsoncpp.*),)
   JSONCPP_LIB = -L../behavioral-model/third_party/jsoncpp/lib -ljsoncpp
 else
@@ -16,7 +16,7 @@ endif
 CXXFLAGS = -std=c++14 -Wall -Wextra -O2 -fPIC -Iinclude -Iinclude/parser -Iinclude/packet -Iinclude/phv -Iinclude/header -Iinclude/data -Iinclude/expression_and_state -Iinclude/calculate_and_check -Iinclude/utils -Iinclude/error -Iinclude/pipeline -Iinclude/pipeline/lookup -Iinclude/pipeline/action -Iinclude/pipeline/core -Isrc/utils -Isrc/pipeline/bf_lpm_trie -Isrc/pipeline -Isrc/pipeline/lookup -Iexamples $(JSONCPP_INC) -DJSONCPP_FOUND
 CFLAGS = -Wall -Wextra -O2 -fPIC -Iinclude -Isrc/pipeline/bf_lpm_trie
 DEBUG_FLAGS = -g -DDEBUG
-LDFLAGS = -lboost_system -lboost_thread -lpthread -lgmp -lgmpxx $(JSONCPP_LIB)
+LDFLAGS = -lboost_system -lboost_thread -lpthread -lgmp -lgmpxx -lpcap $(JSONCPP_LIB)
 
 # 构建目录
 BUILD_DIR = build
@@ -100,8 +100,8 @@ $(STATIC_LIB): $(PARSER_OBJECTS) | dirs
 $(SHARED_LIB): $(PARSER_OBJECTS) | dirs
 	$(CXX) -shared -o $@ $^ $(LDFLAGS)
 
-$(PIPELINE_EXAMPLE_EXE): examples/pipeline_init_example.cpp $(STATIC_LIB) | dirs
-	$(CXX) $(CXXFLAGS) -o $@ $< -L$(BUILD_DIR) -lbmv2_parser $(LDFLAGS)
+$(PIPELINE_EXAMPLE_EXE): examples/pipeline_init_example.cpp examples/pcap_reader.cpp $(STATIC_LIB) | dirs
+	$(CXX) $(CXXFLAGS) -o $@ examples/pipeline_init_example.cpp examples/pcap_reader.cpp -L$(BUILD_DIR) -lbmv2_parser -L/usr/lib/x86_64-linux-gnu -Wl,-rpath,/usr/lib/x86_64-linux-gnu $(LDFLAGS)
 
 $(TEST_PARSER_EXE): examples/test_parser.cpp examples/pcap_reader.cpp examples/verify.cpp $(STATIC_LIB) | dirs
 	$(CXX) $(CXXFLAGS) -o $@ $^ -L$(BUILD_DIR) -lbmv2_parser $(LDFLAGS)

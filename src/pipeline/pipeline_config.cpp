@@ -20,6 +20,7 @@
 #include <iostream>
 #include <stdexcept>
 #include <set>
+#include <map>
 
 namespace bm {
 
@@ -104,10 +105,10 @@ int PipelineConfig::init_from_stream(std::istream *is,
 int PipelineConfig::do_init(const Json::Value &root,
                             LookupStructureFactory *lookup_factory) {
   try {
-    // Check JSON version
-    if (!root.isMember("version") || !root.isMember("program")) {
-      throw json_exception("Invalid JSON format: missing version or program");
-    }
+    // Check JSON version (optional - some JSON files may not have these fields)
+    // if (!root.isMember("version") || !root.isMember("program")) {
+    //   throw json_exception("Invalid JSON format: missing version or program");
+    // }
 
     // Initialize components in order
     // Note: This is a simplified version focusing on pipeline initialization
@@ -228,8 +229,77 @@ void PipelineConfig::init_pipelines(const Json::Value &root,
         MatchKeyBuilder key_builder;
         if (cfg_table.isMember("key")) {
           const Json::Value &cfg_match_key = cfg_table["key"];
-          // Note: Full match key parsing would go here
-          (void)cfg_match_key;
+          
+          // Build a map from header name to header ID from the root JSON
+          std::map<std::string, header_id_t> header_name_to_id;
+          if (root.isMember("headers")) {
+            for (const auto &header : root["headers"]) {
+              if (header.isMember("name") && header.isMember("id")) {
+                std::string h_name = header["name"].asString();
+                header_id_t h_id = header["id"].asInt();
+                header_name_to_id[h_name] = h_id;
+              }
+            }
+          }
+          
+          for (const auto &key_field : cfg_match_key) {
+            if (!key_field.isMember("target")) continue;
+            
+            const Json::Value &target = key_field["target"];
+            if (!target.isArray() || target.size() < 2) continue;
+            
+            std::string header_name = target[0].asString();
+            std::string field_name = target[1].asString();
+            
+            // Get header ID from map
+            auto it = header_name_to_id.find(header_name);
+            if (it == header_name_to_id.end()) {
+              if (outstream) {
+                *outstream << "Warning: Header '" << header_name << "' not found for table '"
+                          << table_name << "'\n";
+              }
+              continue;
+            }
+            header_id_t header_id = it->second;
+            
+            // Get field info from header type
+            const HeaderType &header_type = phv_factory.get_header_type(header_id);
+            int field_offset = -1;
+            size_t field_bitwidth = 0;
+            
+            // Find field in header type
+            for (int i = 0; i < header_type.get_num_fields(); i++) {
+              if (header_type.get_field_name(i) == field_name) {
+                field_offset = i;
+                field_bitwidth = header_type.get_bit_width(i);
+                break;
+              }
+            }
+            
+            if (field_offset < 0 || field_bitwidth == 0) {
+              if (outstream) {
+                *outstream << "Warning: Field '" << field_name << "' not found in header '"
+                          << header_name << "' for table '" << table_name << "'\n";
+              }
+              continue;
+            }
+            
+            // Determine match type
+            std::string match_type_str = key_field.get("match_type", "exact").asString();
+            MatchKeyParam::Type match_type = MatchKeyParam::Type::EXACT;
+            if (match_type_str == "lpm") {
+              match_type = MatchKeyParam::Type::LPM;
+            } else if (match_type_str == "ternary") {
+              match_type = MatchKeyParam::Type::TERNARY;
+            } else if (match_type_str == "range") {
+              match_type = MatchKeyParam::Type::RANGE;
+            } else if (match_type_str == "valid") {
+              match_type = MatchKeyParam::Type::VALID;
+            }
+            
+            // Add field to key builder
+            key_builder.push_back_field(header_id, field_offset, field_bitwidth, match_type, field_name);
+          }
         }
 
         const std::string match_type = cfg_table.isMember("match_type") ?
